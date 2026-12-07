@@ -1,0 +1,89 @@
+body{
+    background-color: #e6edf4;
+}
+.title{
+    font-size: 40px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+.board {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+.colum {
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    background-color: #dde4ed;
+    border: 1px solid rgb(178, 174, 174);
+    border-radius: 5px;
+    height: auto;
+}
+.colum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    direction: rtl;
+    align-items: center;
+}
+.head{
+    font-size:25px ;
+    font-weight: bold;
+    margin: 0px;
+}
+.num{
+    color: blue;
+    background-color:#c4d7f0;
+    border: 1px #c4d7f0;
+   border-radius: 50%;
+   align-items: center;
+   width: 30px;
+    height: 30px;
+     justify-content: center;
+display: flex;
+}
+.blue {
+    background-color: #c4d7f0;
+    color: #1D4ED8;
+}
+
+.yellow {
+    background-color: #ecef3f;
+    color: #92400E;
+}
+
+.green {
+    background-color: #23f56c;
+    color: #166534;
+}
+.card{
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 12px;
+}
+.tit{
+    font-size: 23px;
+    font-weight: bold;
+    margin: 0px;
+}
+.note{
+    color: #64748B;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 0px;
+    margin-top: 5px;
+}
+.tag {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
