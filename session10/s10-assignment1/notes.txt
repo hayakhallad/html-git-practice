@@ -1,0 +1,13 @@
+I used CSS Grid to arrange the three product cards and Flexbox to align the header elements.
+
+I used relative positioning for the cards and absolute positioning for the offer badges.
+
+The inset-inline-end property allows the badges to change their positions when switching between RTL and LTR.
+
+The middle card is raised by 14px using relative positioning and bottom: 14px.
+
+The description has a fixed height of 116px with overflow: auto.
+
+I used a media query to display the cards in one column at screen widths of 800px or less.
+
+I tested the page at 1200px, 390px and 320px and checked the direction change, long titles and scrollable descriptions.
